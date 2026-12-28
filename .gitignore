@@ -1,24 +1,34 @@
-# Python
+# Python and local environments
 __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
-.ruff_cache/
+.cache/
 
-# Experiment trackers and logs
+# Model weights and training state; lightweight JSON histories remain tracked.
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+tokenizer.json
 wandb/
-src/wandb/
 *.log
 
-# Downloaded third-party dataset repository
-pubmedqa_official/
+# Downloaded upstream datasets (prepare_data.py recreates these).
+/assignment1/pubmedqa_official/
+/assignment2/pubmedqa/
+/assignment1/runs/
+/assignment2/runs/
 
-# Generated experiment outputs remain local.
-outputs/
-
-# Local drafts and obsolete experiment notes
-assets/
-original_inference
-LoRA_v4_변경사항_정리.md
-발표_초안_구현방식과_관련개념.md
-실험_결과_분석.md
+# Local secrets and document build intermediates
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.aux
+*.out
+*.toc
+*.synctex.gz
+.DS_Store

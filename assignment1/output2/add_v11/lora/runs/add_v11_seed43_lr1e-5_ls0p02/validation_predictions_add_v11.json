@@ -1,0 +1,752 @@
+[
+  {
+    "pmid": "17919952",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 28.75,
+      "no": 27.0,
+      "maybe": 28.0
+    },
+    "class_probabilities": {
+      "yes": 0.6074815620620584,
+      "no": 0.10556446661296022,
+      "maybe": 0.2869539713249813
+    }
+  },
+  {
+    "pmid": "23999452",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 31.625,
+      "no": 27.0,
+      "maybe": 28.0
+    },
+    "class_probabilities": {
+      "yes": 0.9648293158672729,
+      "no": 0.009458853781210719,
+      "maybe": 0.02571183035151623
+    }
+  },
+  {
+    "pmid": "17916877",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 27.875,
+      "no": 27.75,
+      "maybe": 27.0
+    },
+    "class_probabilities": {
+      "yes": 0.4349038292011268,
+      "no": 0.38380128219217435,
+      "maybe": 0.1812948886066988
+    }
+  },
+  {
+    "pmid": "26449554",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 28.0,
+      "no": 27.625,
+      "maybe": 27.75
+    },
+    "class_probabilities": {
+      "yes": 0.4055001946055472,
+      "no": 0.27869593630004547,
+      "maybe": 0.3158038690944072
+    }
+  },
+  {
+    "pmid": "19406119",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 30.125,
+      "no": 28.875,
+      "maybe": 28.25
+    },
+    "class_probabilities": {
+      "yes": 0.6945120804172973,
+      "no": 0.19898104251690574,
+      "maybe": 0.10650687706579691
+    }
+  },
+  {
+    "pmid": "15962678",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 29.75,
+      "no": 28.625,
+      "maybe": 27.625
+    },
+    "class_probabilities": {
+      "yes": 0.6924798044010132,
+      "no": 0.22481527709461635,
+      "maybe": 0.08270491850437042
+    }
+  },
+  {
+    "pmid": "11555508",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 27.125,
+      "no": 26.0,
+      "maybe": 26.5
+    },
+    "class_probabilities": {
+      "yes": 0.5376592982162166,
+      "no": 0.1745524177640535,
+      "maybe": 0.2877882840197299
+    }
+  },
+  {
+    "pmid": "15939071",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 31.125,
+      "no": 27.5,
+      "maybe": 28.875
+    },
+    "class_probabilities": {
+      "yes": 0.8833545182269242,
+      "no": 0.023540600538738708,
+      "maybe": 0.09310488123433706
+    }
+  },
+  {
+    "pmid": "23972333",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 31.625,
+      "no": 26.5,
+      "maybe": 29.0
+    },
+    "class_probabilities": {
+      "yes": 0.9273117638283354,
+      "no": 0.005513997304936799,
+      "maybe": 0.06717423886672778
+    }
+  },
+  {
+    "pmid": "10783841",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 32.75,
+      "no": 24.75,
+      "maybe": 28.125
+    },
+    "class_probabilities": {
+      "yes": 0.9899626521867857,
+      "no": 0.0003320954728279195,
+      "maybe": 0.009705252340386513
+    }
+  },
+  {
+    "pmid": "8985020",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 28.5,
+      "no": 26.25,
+      "maybe": 26.75
+    },
+    "class_probabilities": {
+      "yes": 0.7817549843965904,
+      "no": 0.08239636915277299,
+      "maybe": 0.13584864645063674
+    }
+  },
+  {
+    "pmid": "20828836",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 27.375,
+      "no": 26.25,
+      "maybe": 26.5
+    },
+    "class_probabilities": {
+      "yes": 0.5742128517698835,
+      "no": 0.186419619115967,
+      "maybe": 0.23936752911414957
+    }
+  },
+  {
+    "pmid": "16195477",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 31.625,
+      "no": 25.625,
+      "maybe": 29.5
+    },
+    "class_probabilities": {
+      "yes": 0.8913357279169829,
+      "no": 0.0022094003757147144,
+      "maybe": 0.10645487170730245
+    }
+  },
+  {
+    "pmid": "26867834",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 28.625,
+      "no": 27.125,
+      "maybe": 27.375
+    },
+    "class_probabilities": {
+      "yes": 0.6624117938958736,
+      "no": 0.14780404965619495,
+      "maybe": 0.18978415644793137
+    }
+  },
+  {
+    "pmid": "17335331",
+    "gold": "yes",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 26.875,
+      "no": 28.125,
+      "maybe": 26.75
+    },
+    "class_probabilities": {
+      "yes": 0.18612131127082523,
+      "no": 0.6496272080276881,
+      "maybe": 0.16425148070148662
+    }
+  },
+  {
+    "pmid": "10808977",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 30.75,
+      "no": 26.375,
+      "maybe": 29.0
+    },
+    "class_probabilities": {
+      "yes": 0.8429129791483206,
+      "no": 0.010610708479512863,
+      "maybe": 0.14647631237216652
+    }
+  },
+  {
+    "pmid": "16498158",
+    "gold": "yes",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 28.0,
+      "no": 28.625,
+      "maybe": 27.5
+    },
+    "class_probabilities": {
+      "yes": 0.2877882840197299,
+      "no": 0.5376592982162166,
+      "maybe": 0.1745524177640535
+    }
+  },
+  {
+    "pmid": "24958650",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 31.875,
+      "no": 28.25,
+      "maybe": 30.125
+    },
+    "class_probabilities": {
+      "yes": 0.8330396585395128,
+      "no": 0.022199754945463814,
+      "maybe": 0.1447605865150234
+    }
+  },
+  {
+    "pmid": "9767546",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 29.5,
+      "no": 26.625,
+      "maybe": 28.375
+    },
+    "class_probabilities": {
+      "yes": 0.7240769901156913,
+      "no": 0.04084962848584205,
+      "maybe": 0.2350733813984666
+    }
+  },
+  {
+    "pmid": "18955431",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 27.875,
+      "no": 25.25,
+      "maybe": 26.5
+    },
+    "class_probabilities": {
+      "yes": 0.7545578959317609,
+      "no": 0.054659990649572755,
+      "maybe": 0.19078211341866638
+    }
+  },
+  {
+    "pmid": "15222284",
+    "gold": "yes",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 28.25,
+      "no": 28.75,
+      "maybe": 28.375
+    },
+    "class_probabilities": {
+      "yes": 0.2644194731816261,
+      "no": 0.4359540098218691,
+      "maybe": 0.29962651699650483
+    }
+  },
+  {
+    "pmid": "17220021",
+    "gold": "yes",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.375,
+      "no": 28.0,
+      "maybe": 27.0
+    },
+    "class_probabilities": {
+      "yes": 0.28125160730012416,
+      "no": 0.5254471783597718,
+      "maybe": 0.19330121434010406
+    }
+  },
+  {
+    "pmid": "24793469",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 32.75,
+      "no": 25.875,
+      "maybe": 29.125
+    },
+    "class_probabilities": {
+      "yes": 0.9730632780026591,
+      "no": 0.001005463987414877,
+      "maybe": 0.025931258009926
+    }
+  },
+  {
+    "pmid": "24315783",
+    "gold": "yes",
+    "prediction": "maybe",
+    "class_logits": {
+      "yes": 27.25,
+      "no": 27.0,
+      "maybe": 27.75
+    },
+    "class_probabilities": {
+      "yes": 0.29175596372884977,
+      "no": 0.2272197730177806,
+      "maybe": 0.48102426325336967
+    }
+  },
+  {
+    "pmid": "19309468",
+    "gold": "yes",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 30.375,
+      "no": 27.125,
+      "maybe": 28.0
+    },
+    "class_probabilities": {
+      "yes": 0.8835571539221249,
+      "no": 0.03425922871738126,
+      "maybe": 0.08218361736049402
+    }
+  },
+  {
+    "pmid": "24142776",
+    "gold": "yes",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 26.5,
+      "no": 28.375,
+      "maybe": 26.875
+    },
+    "class_probabilities": {
+      "yes": 0.11141055129298785,
+      "no": 0.7264880530778339,
+      "maybe": 0.16210139562917808
+    }
+  },
+  {
+    "pmid": "2224269",
+    "gold": "yes",
+    "prediction": "maybe",
+    "class_logits": {
+      "yes": 26.5,
+      "no": 28.0,
+      "maybe": 28.125
+    },
+    "class_probabilities": {
+      "yes": 0.09469600025098811,
+      "no": 0.4243980293295841,
+      "maybe": 0.48090597041942773
+    }
+  },
+  {
+    "pmid": "12153648",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.375,
+      "no": 30.75,
+      "maybe": 27.5
+    },
+    "class_probabilities": {
+      "yes": 0.03189036629428171,
+      "no": 0.9319731144716186,
+      "maybe": 0.03613651923409978
+    }
+  },
+  {
+    "pmid": "21402341",
+    "gold": "no",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 27.375,
+      "no": 27.0,
+      "maybe": 26.5
+    },
+    "class_probabilities": {
+      "yes": 0.4752509958420675,
+      "no": 0.3266349141769859,
+      "maybe": 0.19811408998094665
+    }
+  },
+  {
+    "pmid": "22521460",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.25,
+      "no": 29.625,
+      "maybe": 27.375
+    },
+    "class_probabilities": {
+      "yes": 0.07761467358201367,
+      "no": 0.834436379113241,
+      "maybe": 0.08794894730474545
+    }
+  },
+  {
+    "pmid": "18096128",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.25,
+      "no": 29.0,
+      "maybe": 27.5
+    },
+    "class_probabilities": {
+      "yes": 0.12439933636299548,
+      "no": 0.7158687539278308,
+      "maybe": 0.15973190970917378
+    }
+  },
+  {
+    "pmid": "16241924",
+    "gold": "no",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 29.375,
+      "no": 28.25,
+      "maybe": 27.875
+    },
+    "class_probabilities": {
+      "yes": 0.6460855563489776,
+      "no": 0.20975326999328767,
+      "maybe": 0.14416117365773473
+    }
+  },
+  {
+    "pmid": "24450673",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 29.125,
+      "no": 30.625,
+      "maybe": 29.125
+    },
+    "class_probabilities": {
+      "yes": 0.15428077298188617,
+      "no": 0.6914384540362275,
+      "maybe": 0.15428077298188617
+    }
+  },
+  {
+    "pmid": "22900881",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 26.375,
+      "no": 28.25,
+      "maybe": 27.625
+    },
+    "class_probabilities": {
+      "yes": 0.09081693584520627,
+      "no": 0.5922008117092141,
+      "maybe": 0.31698225244557954
+    }
+  },
+  {
+    "pmid": "27909738",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 26.625,
+      "no": 28.75,
+      "maybe": 26.375
+    },
+    "class_probabilities": {
+      "yes": 0.09850568577644736,
+      "no": 0.8247780090038697,
+      "maybe": 0.07671630521968295
+    }
+  },
+  {
+    "pmid": "20842006",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 29.375,
+      "no": 30.25,
+      "maybe": 28.625
+    },
+    "class_probabilities": {
+      "yes": 0.2583150419419918,
+      "no": 0.6196655721747188,
+      "maybe": 0.1220193858832893
+    }
+  },
+  {
+    "pmid": "19268855",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 26.375,
+      "no": 28.125,
+      "maybe": 27.0
+    },
+    "class_probabilities": {
+      "yes": 0.11597095606226564,
+      "no": 0.6673667740948568,
+      "maybe": 0.21666226984287765
+    }
+  },
+  {
+    "pmid": "24652474",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.0,
+      "no": 27.625,
+      "maybe": 27.125
+    },
+    "class_probabilities": {
+      "yes": 0.2499128797141698,
+      "no": 0.466898727236243,
+      "maybe": 0.2831883930495873
+    }
+  },
+  {
+    "pmid": "25417760",
+    "gold": "no",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 26.25,
+      "no": 26.25,
+      "maybe": 25.375
+    },
+    "class_probabilities": {
+      "yes": 0.4137596568847651,
+      "no": 0.4137596568847651,
+      "maybe": 0.17248068623046983
+    }
+  },
+  {
+    "pmid": "23147106",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.875,
+      "no": 28.25,
+      "maybe": 27.375
+    },
+    "class_probabilities": {
+      "yes": 0.3266349141769859,
+      "no": 0.4752509958420675,
+      "maybe": 0.19811408998094665
+    }
+  },
+  {
+    "pmid": "17595200",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 28.125,
+      "no": 28.25,
+      "maybe": 26.75
+    },
+    "class_probabilities": {
+      "yes": 0.4191135829338874,
+      "no": 0.4749179081608295,
+      "maybe": 0.10596850890528317
+    }
+  },
+  {
+    "pmid": "17008699",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 26.75,
+      "no": 27.0,
+      "maybe": 26.25
+    },
+    "class_probabilities": {
+      "yes": 0.3459541948223697,
+      "no": 0.4442139791616654,
+      "maybe": 0.2098318260159648
+    }
+  },
+  {
+    "pmid": "12142826",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.875,
+      "no": 31.75,
+      "maybe": 29.375
+    },
+    "class_probabilities": {
+      "yes": 0.01863433180117878,
+      "no": 0.8978523870324252,
+      "maybe": 0.08351328116639598
+    }
+  },
+  {
+    "pmid": "12068831",
+    "gold": "no",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.75,
+      "no": 28.625,
+      "maybe": 27.75
+    },
+    "class_probabilities": {
+      "yes": 0.22733083644618537,
+      "no": 0.5453383271076292,
+      "maybe": 0.22733083644618537
+    }
+  },
+  {
+    "pmid": "22849512",
+    "gold": "maybe",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 31.625,
+      "no": 25.75,
+      "maybe": 29.0
+    },
+    "class_probabilities": {
+      "yes": 0.9300175283725942,
+      "no": 0.0026122278344999092,
+      "maybe": 0.06737024379290579
+    }
+  },
+  {
+    "pmid": "26686513",
+    "gold": "maybe",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 26.5,
+      "no": 27.5,
+      "maybe": 26.625
+    },
+    "class_probabilities": {
+      "yes": 0.20612478011030597,
+      "no": 0.5603052441689611,
+      "maybe": 0.2335699757207329
+    }
+  },
+  {
+    "pmid": "17179167",
+    "gold": "maybe",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 27.125,
+      "no": 28.375,
+      "maybe": 27.625
+    },
+    "class_probabilities": {
+      "yes": 0.1628912750924906,
+      "no": 0.5685464148510541,
+      "maybe": 0.26856231005645526
+    }
+  },
+  {
+    "pmid": "22302658",
+    "gold": "maybe",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 29.125,
+      "no": 27.875,
+      "maybe": 27.0
+    },
+    "class_probabilities": {
+      "yes": 0.7112690367981779,
+      "no": 0.20378199090080504,
+      "maybe": 0.08494897230101701
+    }
+  },
+  {
+    "pmid": "22954812",
+    "gold": "maybe",
+    "prediction": "yes",
+    "class_logits": {
+      "yes": 28.375,
+      "no": 26.125,
+      "maybe": 27.0
+    },
+    "class_probabilities": {
+      "yes": 0.7362475471950388,
+      "no": 0.0775999205599317,
+      "maybe": 0.1861525322450296
+    }
+  },
+  {
+    "pmid": "24183388",
+    "gold": "maybe",
+    "prediction": "no",
+    "class_logits": {
+      "yes": 28.5,
+      "no": 29.625,
+      "maybe": 28.875
+    },
+    "class_probabilities": {
+      "yes": 0.18066167565683217,
+      "no": 0.5564771373119389,
+      "maybe": 0.26286118703122885
+    }
+  }
+]

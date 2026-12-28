@@ -1,0 +1,66 @@
+{
+  "experiment": "full_v10",
+  "source_version": "v10",
+  "method": "full",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "selection_metric": "selection_score",
+  "accuracy_prefilter": false,
+  "metrics": {
+    "accuracy": 0.736,
+    "macro_f1": 0.5767967013877408,
+    "weighted_f1": 0.7222981351844227,
+    "minimum_class_f1": 0.15730337078651685,
+    "balanced_accuracy": 0.5770553489617035,
+    "per_class": {
+      "yes": {
+        "precision": 0.7811447811447811,
+        "recall": 0.8405797101449275,
+        "f1": 0.8097731239092496,
+        "support": 276,
+        "predicted_count": 297
+      },
+      "no": {
+        "precision": 0.7633136094674556,
+        "recall": 0.7633136094674556,
+        "f1": 0.7633136094674556,
+        "support": 169,
+        "predicted_count": 169
+      },
+      "maybe": {
+        "precision": 0.20588235294117646,
+        "recall": 0.12727272727272726,
+        "f1": 0.15730337078651685,
+        "support": 55,
+        "predicted_count": 34
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        232,
+        25,
+        19
+      ],
+      [
+        32,
+        129,
+        8
+      ],
+      [
+        33,
+        15,
+        7
+      ]
+    ],
+    "num_samples": 500,
+    "selection_score": 0.5565793547123996
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": "v1",
+  "method": "lora",
+  "selected_learning_rate": 1e-05,
+  "checkpoints": {
+    "42": {
+      "link": "/home/gyeonglim/assignment1/output2/v1/lora/best_checkpoints/seed42_best_checkpoint_v1",
+      "target": "/home/gyeonglim/assignment1/output2/v1/lora/runs/v1_seed42_lr1e-5/checkpoints_v1/checkpoint-57",
+      "selected_epoch": 1
+    },
+    "43": {
+      "link": "/home/gyeonglim/assignment1/output2/v1/lora/best_checkpoints/seed43_best_checkpoint_v1",
+      "target": "/home/gyeonglim/assignment1/output2/v1/lora/runs/v1_seed43_lr1e-5/checkpoints_v1/checkpoint-57",
+      "selected_epoch": 1
+    },
+    "44": {
+      "link": "/home/gyeonglim/assignment1/output2/v1/lora/best_checkpoints/seed44_best_checkpoint_v1",
+      "target": "/home/gyeonglim/assignment1/output2/v1/lora/runs/v1_seed44_lr1e-5/checkpoints_v1/checkpoint-57",
+      "selected_epoch": 1
+    }
+  }
+}

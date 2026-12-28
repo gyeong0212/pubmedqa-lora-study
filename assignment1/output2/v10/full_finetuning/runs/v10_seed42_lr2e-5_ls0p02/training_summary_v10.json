@@ -1,0 +1,427 @@
+{
+  "version": "v10",
+  "method": "full",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "q_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "seed": 42,
+  "learning_rate": 2e-05,
+  "method_base_learning_rate": 2e-05,
+  "layer_learning_rate_groups": [
+    {
+      "name": "layers_0_7",
+      "start": 0,
+      "end": 7,
+      "multiplier": 1.0
+    },
+    {
+      "name": "layers_8_14",
+      "start": 8,
+      "end": 14,
+      "multiplier": 1.15
+    },
+    {
+      "name": "layers_15_27",
+      "start": 15,
+      "end": 27,
+      "multiplier": 0.9
+    }
+  ],
+  "non_layer_learning_rate_multiplier": 1.0,
+  "label_smoothing": 0.02,
+  "label_smoothing_space": "yes/no/maybe tokens only",
+  "label_smoothing_distribution": "0.98 target, 0.01 each other class token",
+  "loss_space": "full vocabulary at the single class-token position",
+  "class_weight_reduction": "mean(weight * sample_loss); no batch weight-sum division",
+  "supervised_tokens": "one class token; prompt/EOS/padding excluded",
+  "epochs": 5,
+  "early_stopping": {
+    "metric": "selection_score",
+    "patience": 2,
+    "threshold": 0.0,
+    "greater_is_better": true
+  },
+  "train_batch_size_per_device": 1,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "eval_batch_size_per_device": 1,
+  "optimizer": "AdamW (adamw_torch)",
+  "lr_scheduler": "linear",
+  "warmup_steps": 23,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "max_sequence_length": 2048,
+  "class_weights": {
+    "yes": 1.0,
+    "no": 1.0,
+    "maybe": 1.5
+  },
+  "precision": "bf16 required",
+  "evaluation_strategy": "epoch",
+  "checkpoint_strategy": "epoch",
+  "load_best_model_at_end": true,
+  "best_model_metric": "selection_score",
+  "train_validation_source": "pubmedqa_official/data/pqal_fold3",
+  "reused_split_manifest": "output2/v1/data_split_manifest_v1.json",
+  "final_test_source": "pubmedqa_official/data/test_set.json",
+  "label_token_ids": {
+    "yes": 9693,
+    "no": 2152,
+    "maybe": 36760
+  },
+  "epoch_metrics": [
+    {
+      "version": "v10",
+      "epoch": 1,
+      "optimizer_step": 57,
+      "recorded_at_utc": "2026-09-30T15:13:46.160128+00:00",
+      "train_loss": 7.48910629540159,
+      "validation_loss": 0.814319908618927,
+      "accuracy": 0.68,
+      "macro_f1": 0.46330680813439434,
+      "weighted_f1": 0.6264190981432362,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.4851125635439361,
+      "selection_score": 0.4573227232537578,
+      "per_class_f1": {
+        "yes": 0.7692307692307693,
+        "no": 0.6206896551724138,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 38,
+        "no": 12,
+        "maybe": 0
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          25,
+          2,
+          0
+        ],
+        [
+          8,
+          9,
+          0
+        ],
+        [
+          5,
+          1,
+          0
+        ]
+      ],
+      "gradient_norm": 106.5,
+      "learning_rate": 1.5732824427480915e-05,
+      "gpu_peak_allocated_gb": 12.875116348266602,
+      "gpu_peak_reserved_gb": 15.169921875,
+      "epoch_wall_seconds": 252.91215268200176,
+      "training_elapsed_seconds": 252.91215268200176,
+      "total_elapsed_seconds": 274.63944751599774,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v10/full_finetuning/checkpoints/v10_seed42_lr2e-5_ls0p02/checkpoint-57"
+    },
+    {
+      "version": "v10",
+      "epoch": 2,
+      "optimizer_step": 114,
+      "recorded_at_utc": "2026-09-30T15:19:19.554677+00:00",
+      "train_loss": 5.158027515076754,
+      "validation_loss": 1.0146598815917969,
+      "accuracy": 0.62,
+      "macro_f1": 0.5283900160560503,
+      "weighted_f1": 0.6410392643409721,
+      "minimum_class_f1": 0.23529411764705882,
+      "balanced_accuracy": 0.5344952795933188,
+      "selection_score": 0.5064148299518318,
+      "per_class_f1": {
+        "yes": 0.7692307692307693,
+        "no": 0.5806451612903226,
+        "maybe": 0.23529411764705882
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 25,
+        "no": 14,
+        "maybe": 11
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          20,
+          4,
+          3
+        ],
+        [
+          2,
+          9,
+          6
+        ],
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "gradient_norm": 222.0,
+      "learning_rate": 1.181679389312977e-05,
+      "gpu_peak_allocated_gb": 12.875176429748535,
+      "gpu_peak_reserved_gb": 15.169921875,
+      "epoch_wall_seconds": 333.39455068999814,
+      "training_elapsed_seconds": 586.3067033719999,
+      "total_elapsed_seconds": 608.0339982059959,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v10/full_finetuning/checkpoints/v10_seed42_lr2e-5_ls0p02/checkpoint-114"
+    },
+    {
+      "version": "v10",
+      "epoch": 3,
+      "optimizer_step": 171,
+      "recorded_at_utc": "2026-09-30T15:24:12.202781+00:00",
+      "train_loss": 3.4426531875342654,
+      "validation_loss": 1.0568811893463135,
+      "accuracy": 0.68,
+      "macro_f1": 0.46941081517352706,
+      "weighted_f1": 0.6347312348668281,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.4996368917937546,
+      "selection_score": 0.45976432606941087,
+      "per_class_f1": {
+        "yes": 0.7796610169491526,
+        "no": 0.6285714285714286,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 32,
+        "no": 18,
+        "maybe": 0
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          4,
+          0
+        ],
+        [
+          6,
+          11,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "gradient_norm": 412.0,
+      "learning_rate": 7.900763358778626e-06,
+      "gpu_peak_allocated_gb": 12.875173568725586,
+      "gpu_peak_reserved_gb": 15.169921875,
+      "epoch_wall_seconds": 292.6480951340054,
+      "training_elapsed_seconds": 878.9547985060053,
+      "total_elapsed_seconds": 900.6820933400013,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v10/full_finetuning/checkpoints/v10_seed42_lr2e-5_ls0p02/checkpoint-171"
+    },
+    {
+      "version": "v10",
+      "epoch": 4,
+      "optimizer_step": 228,
+      "recorded_at_utc": "2026-09-30T15:28:48.323084+00:00",
+      "train_loss": 2.204903853567023,
+      "validation_loss": 1.21540105342865,
+      "accuracy": 0.62,
+      "macro_f1": 0.4495200264812976,
+      "weighted_f1": 0.6019066534260178,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.46986201888162676,
+      "selection_score": 0.42780801059251905,
+      "per_class_f1": {
+        "yes": 0.7169811320754716,
+        "no": 0.631578947368421,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 26,
+        "no": 21,
+        "maybe": 3
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          19,
+          6,
+          2
+        ],
+        [
+          4,
+          12,
+          1
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "gradient_norm": 3.828125,
+      "learning_rate": 3.984732824427481e-06,
+      "gpu_peak_allocated_gb": 12.875442028045654,
+      "gpu_peak_reserved_gb": 15.169921875,
+      "epoch_wall_seconds": 276.1203107900001,
+      "training_elapsed_seconds": 1155.0751092960054,
+      "total_elapsed_seconds": 1176.8024041300014,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v10/full_finetuning/checkpoints/v10_seed42_lr2e-5_ls0p02/checkpoint-228"
+    }
+  ],
+  "checkpoint_selection": {
+    "formula": "0.4*accuracy + 0.4*macro_f1 + 0.2*minimum_class_f1",
+    "maximum_accuracy": 0.68,
+    "accuracy_window": 0.02,
+    "accuracy_candidate_epochs": [
+      1,
+      3
+    ],
+    "maximum_candidate_selection_score": 0.45976432606941087,
+    "score_tolerance": 0.005,
+    "near_score_candidate_epochs": [
+      1,
+      3
+    ],
+    "tie_breakers": "lower validation loss, then earlier epoch",
+    "selected_epoch": 1,
+    "selected_checkpoint": "/home/gyeonglim/assignment1/output2/v10/full_finetuning/checkpoints/v10_seed42_lr2e-5_ls0p02/checkpoint-57",
+    "selected_metrics": {
+      "version": "v10",
+      "epoch": 1,
+      "optimizer_step": 57,
+      "recorded_at_utc": "2026-09-30T15:13:46.160128+00:00",
+      "train_loss": 7.48910629540159,
+      "validation_loss": 0.814319908618927,
+      "accuracy": 0.68,
+      "macro_f1": 0.46330680813439434,
+      "weighted_f1": 0.6264190981432362,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.4851125635439361,
+      "selection_score": 0.4573227232537578,
+      "per_class_f1": {
+        "yes": 0.7692307692307693,
+        "no": 0.6206896551724138,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 38,
+        "no": 12,
+        "maybe": 0
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          25,
+          2,
+          0
+        ],
+        [
+          8,
+          9,
+          0
+        ],
+        [
+          5,
+          1,
+          0
+        ]
+      ],
+      "gradient_norm": 106.5,
+      "learning_rate": 1.5732824427480915e-05,
+      "gpu_peak_allocated_gb": 12.875116348266602,
+      "gpu_peak_reserved_gb": 15.169921875,
+      "epoch_wall_seconds": 252.91215268200176,
+      "training_elapsed_seconds": 252.91215268200176,
+      "total_elapsed_seconds": 274.63944751599774,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v10/full_finetuning/checkpoints/v10_seed42_lr2e-5_ls0p02/checkpoint-57"
+    }
+  },
+  "parameter_counts": {
+    "total": 1543714304,
+    "trainable": 1543714304
+  },
+  "layerwise_trainable_parameter_groups": [
+    {
+      "multiplier": 0.9,
+      "learning_rate": 1.8e-05,
+      "parameter_tensors": 156,
+      "parameters": 608371712
+    },
+    {
+      "multiplier": 1.0,
+      "learning_rate": 2e-05,
+      "parameter_tensors": 98,
+      "parameters": 607757824
+    },
+    {
+      "multiplier": 1.15,
+      "learning_rate": 2.3e-05,
+      "parameter_tensors": 84,
+      "parameters": 327584768
+    }
+  ],
+  "completed_epochs": 4,
+  "stopped_early": true,
+  "maximum_gpu_allocated_gb": 12.875442028045654,
+  "maximum_gpu_reserved_gb": 15.169921875,
+  "timing": {
+    "started_at_utc": "2026-09-30T15:09:11.520668+00:00",
+    "finished_at_utc": "2026-09-30T15:30:09.443410+00:00",
+    "total_wall_seconds": 1257.9252851279962,
+    "trainer_train_runtime_seconds": 1184.3052
+  }
+}

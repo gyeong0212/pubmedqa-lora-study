@@ -1,0 +1,63 @@
+{
+  "version": "v11",
+  "method": "inference_only_base_model",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "inference_wall_seconds": 75.0585103300109,
+  "started_at_utc": "2026-10-01T05:42:27.326036+00:00",
+  "finished_at_utc": "2026-10-01T05:43:42.384582+00:00",
+  "metrics": {
+    "accuracy": 0.668,
+    "macro_f1": 0.4344743328357314,
+    "weighted_f1": 0.6051251227063354,
+    "minimum_class_f1": 0.0,
+    "balanced_accuracy": 0.4538490123774405,
+    "per_class": {
+      "yes": {
+        "precision": 0.6365795724465558,
+        "recall": 0.9710144927536232,
+        "f1": 0.7690100430416069,
+        "support": 276,
+        "predicted_count": 421
+      },
+      "no": {
+        "precision": 0.8461538461538461,
+        "recall": 0.3905325443786982,
+        "f1": 0.5344129554655871,
+        "support": 169,
+        "predicted_count": 78
+      },
+      "maybe": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 55,
+        "predicted_count": 1
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        268,
+        8,
+        0
+      ],
+      [
+        102,
+        66,
+        1
+      ],
+      [
+        51,
+        4,
+        0
+      ]
+    ],
+    "num_samples": 500,
+    "selection_score": 0.4409897331342926
+  }
+}

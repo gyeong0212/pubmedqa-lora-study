@@ -1,0 +1,69 @@
+{
+  "version": "v6",
+  "method": "lora",
+  "experiment": "contextdrop",
+  "learning_rate": 1e-05,
+  "label_smoothing": 0.02,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "rule": "equal mean of three models' 3-class softmax probabilities",
+  "model_inference_wall_seconds_sum": 232.90241475892253,
+  "voting_wall_seconds": 0.005415285937488079,
+  "metrics": {
+    "accuracy": 0.716,
+    "macro_f1": 0.5200924044461459,
+    "weighted_f1": 0.6822241069588008,
+    "minimum_class_f1": 0.06349206349206349,
+    "balanced_accuracy": 0.5345964143623007,
+    "per_class": {
+      "yes": {
+        "precision": 0.7389937106918238,
+        "recall": 0.8514492753623188,
+        "f1": 0.7912457912457912,
+        "support": 276,
+        "predicted_count": 318
+      },
+      "no": {
+        "precision": 0.6954022988505747,
+        "recall": 0.7159763313609467,
+        "f1": 0.7055393586005831,
+        "support": 169,
+        "predicted_count": 174
+      },
+      "maybe": {
+        "precision": 0.25,
+        "recall": 0.03636363636363636,
+        "f1": 0.06349206349206349,
+        "support": 55,
+        "predicted_count": 8
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        235,
+        40,
+        1
+      ],
+      [
+        43,
+        121,
+        5
+      ],
+      [
+        40,
+        13,
+        2
+      ]
+    ],
+    "num_samples": 500,
+    "selection_score": 0.5071353744768711
+  }
+}

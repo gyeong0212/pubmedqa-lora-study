@@ -1,0 +1,47 @@
+{
+  "version": "v11",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "token_ids": {
+    "yes": 9693,
+    "no": 2152,
+    "maybe": 36760
+  },
+  "diagnostics": {
+    "yes": {
+      "label_text": "yes",
+      "label_ids": [
+        9693
+      ],
+      "assistant_suffix_text_repr": "'yes<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        9693,
+        151645,
+        198
+      ]
+    },
+    "no": {
+      "label_text": "no",
+      "label_ids": [
+        2152
+      ],
+      "assistant_suffix_text_repr": "'no<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        2152,
+        151645,
+        198
+      ]
+    },
+    "maybe": {
+      "label_text": "maybe",
+      "label_ids": [
+        36760
+      ],
+      "assistant_suffix_text_repr": "'maybe<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        36760,
+        151645,
+        198
+      ]
+    }
+  }
+}

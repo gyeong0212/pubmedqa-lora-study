@@ -1,0 +1,66 @@
+{
+  "experiment": "selection_rule_a_v4_full",
+  "method": "full",
+  "source_version": "v4",
+  "selection_metric": "selection_score",
+  "accuracy_prefilter": false,
+  "selected_epochs": {
+    "42": 2,
+    "43": 2,
+    "44": 2
+  },
+  "metrics": {
+    "accuracy": 0.716,
+    "macro_f1": 0.5628717819348569,
+    "weighted_f1": 0.7047205875645386,
+    "minimum_class_f1": 0.16842105263157894,
+    "balanced_accuracy": 0.5583610740801376,
+    "per_class": {
+      "yes": {
+        "precision": 0.7612903225806451,
+        "recall": 0.855072463768116,
+        "f1": 0.8054607508532423,
+        "support": 276,
+        "predicted_count": 310
+      },
+      "no": {
+        "precision": 0.76,
+        "recall": 0.6745562130177515,
+        "f1": 0.7147335423197492,
+        "support": 169,
+        "predicted_count": 150
+      },
+      "maybe": {
+        "precision": 0.2,
+        "recall": 0.14545454545454545,
+        "f1": 0.16842105263157894,
+        "support": 55,
+        "predicted_count": 40
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        236,
+        23,
+        17
+      ],
+      [
+        40,
+        114,
+        15
+      ],
+      [
+        34,
+        13,
+        8
+      ]
+    ],
+    "num_samples": 500,
+    "selection_score": 0.5452329233002585
+  }
+}

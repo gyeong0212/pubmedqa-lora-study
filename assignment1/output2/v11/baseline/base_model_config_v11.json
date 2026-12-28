@@ -1,0 +1,70 @@
+{
+  "version": "v11",
+  "method": "inference_only_base_model",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "training_performed": false,
+  "adapter_loaded": false,
+  "fine_tuned_checkpoint_loaded": false,
+  "calibration_applied": false,
+  "ensemble_applied": false,
+  "random_seed": null,
+  "determinism_note": "eval mode; argmax over base-model class logits; no sampling",
+  "system_prompt": "You are answering a biomedical research question. Read the question and contexts carefully. Answer with exactly one word: yes, no, or maybe. Do not provide an explanation.",
+  "prompt_builder": "src2/v11/data_v11.py:build_messages",
+  "test_source": "pubmedqa_official/data/test_set.json",
+  "test_size": 500,
+  "max_sequence_length": 2048,
+  "truncation": "leftmost prompt tokens dropped; class token retained",
+  "eval_batch_size_per_device": 1,
+  "precision": "bfloat16",
+  "labels_in_tie_order": [
+    "yes",
+    "no",
+    "maybe"
+  ],
+  "decision_rule": "argmax of yes/no/maybe logits at the first assistant answer-token position",
+  "label_token_ids": {
+    "yes": 9693,
+    "no": 2152,
+    "maybe": 36760
+  },
+  "label_token_diagnostics": {
+    "yes": {
+      "label_text": "yes",
+      "label_ids": [
+        9693
+      ],
+      "assistant_suffix_text_repr": "'yes<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        9693,
+        151645,
+        198
+      ]
+    },
+    "no": {
+      "label_text": "no",
+      "label_ids": [
+        2152
+      ],
+      "assistant_suffix_text_repr": "'no<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        2152,
+        151645,
+        198
+      ]
+    },
+    "maybe": {
+      "label_text": "maybe",
+      "label_ids": [
+        36760
+      ],
+      "assistant_suffix_text_repr": "'maybe<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        36760,
+        151645,
+        198
+      ]
+    }
+  }
+}

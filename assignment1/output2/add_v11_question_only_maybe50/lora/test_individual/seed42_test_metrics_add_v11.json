@@ -1,0 +1,63 @@
+{
+  "version": "add_v11",
+  "method": "lora",
+  "seed": 42,
+  "learning_rate": 1e-05,
+  "label_smoothing": 0.02,
+  "checkpoint": "/home/gyeonglim/assignment1/output2/add_v11/lora/checkpoints/add_v11_seed42_lr1e-5_ls0p02/checkpoint-114",
+  "inference_wall_seconds": 40.42682275600964,
+  "metrics": {
+    "accuracy": 0.7,
+    "macro_f1": 0.5256030888112755,
+    "weighted_f1": 0.6754629444025898,
+    "minimum_class_f1": 0.12048192771084337,
+    "balanced_accuracy": 0.5203767804102252,
+    "per_class": {
+      "yes": {
+        "precision": 0.7094017094017094,
+        "recall": 0.9021739130434783,
+        "f1": 0.7942583732057417,
+        "support": 276,
+        "predicted_count": 351
+      },
+      "no": {
+        "precision": 0.7933884297520661,
+        "recall": 0.5680473372781065,
+        "f1": 0.6620689655172414,
+        "support": 169,
+        "predicted_count": 121
+      },
+      "maybe": {
+        "precision": 0.17857142857142858,
+        "recall": 0.09090909090909091,
+        "f1": 0.12048192771084337,
+        "support": 55,
+        "predicted_count": 28
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        249,
+        18,
+        9
+      ],
+      [
+        59,
+        96,
+        14
+      ],
+      [
+        43,
+        7,
+        5
+      ]
+    ],
+    "num_samples": 500,
+    "selection_score": 0.5143376210666788
+  }
+}

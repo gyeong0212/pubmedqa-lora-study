@@ -1,0 +1,61 @@
+{
+  "seed": 42,
+  "selected_epoch": 2,
+  "checkpoint": "/home/gyeonglim/assignment1/output2/selection_rule_a_v4_full/reconstructed_seed42_checkpoints/checkpoint-114",
+  "provenance": "retrained v4 Full seed 42 through epoch 2",
+  "inference_wall_seconds": 36.15073955299158,
+  "metrics": {
+    "accuracy": 0.692,
+    "macro_f1": 0.5814689044649314,
+    "weighted_f1": 0.7055255763827216,
+    "minimum_class_f1": 0.24113475177304963,
+    "balanced_accuracy": 0.5806622957124629,
+    "per_class": {
+      "yes": {
+        "precision": 0.7859649122807018,
+        "recall": 0.8115942028985508,
+        "f1": 0.7985739750445633,
+        "support": 276,
+        "predicted_count": 285
+      },
+      "no": {
+        "precision": 0.813953488372093,
+        "recall": 0.621301775147929,
+        "f1": 0.7046979865771812,
+        "support": 169,
+        "predicted_count": 129
+      },
+      "maybe": {
+        "precision": 0.19767441860465115,
+        "recall": 0.3090909090909091,
+        "f1": 0.24113475177304963,
+        "support": 55,
+        "predicted_count": 86
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        224,
+        16,
+        36
+      ],
+      [
+        31,
+        105,
+        33
+      ],
+      [
+        30,
+        8,
+        17
+      ]
+    ],
+    "num_samples": 500,
+    "selection_score": 0.5576145121405824
+  }
+}

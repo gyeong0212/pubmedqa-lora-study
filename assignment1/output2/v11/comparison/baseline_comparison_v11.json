@@ -1,0 +1,49 @@
+{
+  "version": "v11",
+  "test_set_size": 500,
+  "comparison_note": "The base model is one deterministic inference-only model; each trained result is the existing equal-probability soft vote over three seed models.",
+  "models": {
+    "base_model": {
+      "accuracy": 0.668,
+      "macro_f1": 0.4344743328357314,
+      "weighted_f1": 0.6051251227063354,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.4538490123774405,
+      "selection_score": 0.4409897331342926
+    },
+    "lora_soft_voting": {
+      "accuracy": 0.724,
+      "macro_f1": 0.5357544561206425,
+      "weighted_f1": 0.6917268580035518,
+      "minimum_class_f1": 0.09523809523809523,
+      "balanced_accuracy": 0.5465741801862203,
+      "selection_score": 0.5229494014958761
+    },
+    "full_finetuning_soft_voting": {
+      "accuracy": 0.722,
+      "macro_f1": 0.5926659863370188,
+      "weighted_f1": 0.7203638495714074,
+      "minimum_class_f1": 0.23636363636363636,
+      "balanced_accuracy": 0.5877779596843141,
+      "selection_score": 0.5731391218075348
+    }
+  },
+  "trained_minus_base_deltas": {
+    "lora_soft_voting": {
+      "accuracy_minus_base": 0.05599999999999994,
+      "macro_f1_minus_base": 0.10128012328491115,
+      "weighted_f1_minus_base": 0.08660173529721638,
+      "minimum_class_f1_minus_base": 0.09523809523809523,
+      "balanced_accuracy_minus_base": 0.09272516780877976,
+      "selection_score_minus_base": 0.08195966836158347
+    },
+    "full_finetuning_soft_voting": {
+      "accuracy_minus_base": 0.05399999999999994,
+      "macro_f1_minus_base": 0.15819165350128744,
+      "weighted_f1_minus_base": 0.11523872686507197,
+      "minimum_class_f1_minus_base": 0.23636363636363636,
+      "balanced_accuracy_minus_base": 0.1339289473068736,
+      "selection_score_minus_base": 0.13214938867324216
+    }
+  }
+}

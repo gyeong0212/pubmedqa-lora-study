@@ -1,0 +1,64 @@
+{
+  "version": "v6",
+  "method": "full",
+  "experiment": "contextdrop",
+  "seed": 43,
+  "learning_rate": 2e-05,
+  "label_smoothing": 0.02,
+  "checkpoint": "/home/gyeonglim/assignment1/output2/v6/full_finetuning/contextdrop/checkpoints/v6_seed43_lr2e-5_ls0p02/checkpoint-228",
+  "inference_wall_seconds": 112.00984471593983,
+  "metrics": {
+    "accuracy": 0.742,
+    "macro_f1": 0.5747922845666745,
+    "weighted_f1": 0.7245833725892313,
+    "minimum_class_f1": 0.14285714285714285,
+    "balanced_accuracy": 0.5765903178946657,
+    "per_class": {
+      "yes": {
+        "precision": 0.7807308970099668,
+        "recall": 0.8514492753623188,
+        "f1": 0.8145580589254766,
+        "support": 276,
+        "predicted_count": 301
+      },
+      "no": {
+        "precision": 0.7647058823529411,
+        "recall": 0.7692307692307693,
+        "f1": 0.7669616519174042,
+        "support": 169,
+        "predicted_count": 170
+      },
+      "maybe": {
+        "precision": 0.20689655172413793,
+        "recall": 0.10909090909090909,
+        "f1": 0.14285714285714285,
+        "support": 55,
+        "predicted_count": 29
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        235,
+        26,
+        15
+      ],
+      [
+        31,
+        130,
+        8
+      ],
+      [
+        35,
+        14,
+        6
+      ]
+    ],
+    "num_samples": 500,
+    "selection_score": 0.5552883423980984
+  }
+}
