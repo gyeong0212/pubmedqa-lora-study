@@ -1,0 +1,670 @@
+{
+  "version": "v6",
+  "method": "lora",
+  "experiment": "contextdrop",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "seed": 43,
+  "learning_rate": 2e-05,
+  "label_smoothing": 0.02,
+  "label_smoothing_space": "yes/no/maybe class-token logits only",
+  "label_smoothing_distribution": "0.98 target, 0.01 each other class token",
+  "loss_space": "full vocabulary at the single class-token position",
+  "classification_objective_matches_v4": true,
+  "class_weights": {
+    "yes": 1.0,
+    "no": 1.0,
+    "maybe": 1.5
+  },
+  "class_weight_reduction": "mean(weight * sample_loss); no batch weight-sum division",
+  "contextdrop": true,
+  "contextdrop_probability": 0.3,
+  "lambda_consistency": 0.2,
+  "protected_sections": [
+    "RESULT",
+    "RESULTS",
+    "CONCLUSION",
+    "CONCLUSIONS",
+    "FINDING",
+    "FINDINGS"
+  ],
+  "preferred_drop_sections": [
+    "BACKGROUND",
+    "OBJECTIVE",
+    "AIM",
+    "PURPOSE",
+    "METHOD",
+    "METHODS",
+    "STUDY DESIGN",
+    "DESIGN",
+    "SETTING",
+    "PARTICIPANTS",
+    "PATIENTS",
+    "INTERVENTION"
+  ],
+  "supervised_tokens": "one class token; prompt/EOS/padding excluded",
+  "epochs": 4,
+  "train_batch_size_per_device": 1,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "eval_batch_size_per_device": 1,
+  "optimizer": "AdamW (adamw_torch)",
+  "lr_scheduler": "linear",
+  "warmup_steps": 23,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "max_sequence_length": 2048,
+  "precision": "bf16 required",
+  "evaluation_strategy": "epoch",
+  "checkpoint_strategy": "epoch",
+  "train_validation_source": "pubmedqa_official/data/pqal_fold3",
+  "reused_split_manifest": "output2/v1/data_split_manifest_v1.json",
+  "final_test_source": "pubmedqa_official/data/test_set.json",
+  "label_token_ids": {
+    "yes": 9693,
+    "no": 2152,
+    "maybe": 36760
+  },
+  "label_token_diagnostics": {
+    "yes": {
+      "label_text": "yes",
+      "label_ids": [
+        9693
+      ],
+      "assistant_suffix_text_repr": "'yes<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        9693,
+        151645,
+        198
+      ],
+      "leading_space_included": false,
+      "tokenized_sequence": [
+        "yes",
+        "<|im_end|>",
+        "Ċ"
+      ]
+    },
+    "no": {
+      "label_text": "no",
+      "label_ids": [
+        2152
+      ],
+      "assistant_suffix_text_repr": "'no<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        2152,
+        151645,
+        198
+      ],
+      "leading_space_included": false,
+      "tokenized_sequence": [
+        "no",
+        "<|im_end|>",
+        "Ċ"
+      ]
+    },
+    "maybe": {
+      "label_text": "maybe",
+      "label_ids": [
+        36760
+      ],
+      "assistant_suffix_text_repr": "'maybe<|im_end|>\\n'",
+      "assistant_suffix_ids": [
+        36760,
+        151645,
+        198
+      ],
+      "leading_space_included": false,
+      "tokenized_sequence": [
+        "maybe",
+        "<|im_end|>",
+        "Ċ"
+      ]
+    }
+  },
+  "train_class_counts": {
+    "yes": 249,
+    "no": 152,
+    "maybe": 49
+  },
+  "epoch_metrics": [
+    {
+      "version": "v6",
+      "epoch": 1,
+      "optimizer_step": 57,
+      "recorded_at_utc": "2026-09-29T08:36:31.837767+00:00",
+      "train_loss": 9.245819627192983,
+      "validation_loss": 0.7986943125724792,
+      "accuracy": 0.66,
+      "macro_f1": 0.46388888888888885,
+      "weighted_f1": 0.6265000000000001,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.4800290486564996,
+      "selection_score": 0.4495555555555556,
+      "per_class_f1": {
+        "yes": 0.7666666666666667,
+        "no": 0.625,
+        "maybe": 0.0
+      },
+      "per_class_precision": {
+        "yes": 0.696969696969697,
+        "no": 0.6666666666666666,
+        "maybe": 0.0
+      },
+      "per_class_recall": {
+        "yes": 0.8518518518518519,
+        "no": 0.5882352941176471,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 33,
+        "no": 15,
+        "maybe": 2
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          2,
+          2
+        ],
+        [
+          7,
+          10,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "gradient_norm": 21.617128372192383,
+      "learning_rate": 1.678048780487805e-05,
+      "gpu_peak_allocated_gb": 4.097437381744385,
+      "gpu_peak_reserved_gb": 8.806640625,
+      "epoch_wall_seconds": 190.1905321239028,
+      "training_elapsed_seconds": 190.1905321239028,
+      "total_elapsed_seconds": 214.42471585189924,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v6/lora/contextdrop/checkpoints/v6_seed43_lr2e-5_ls0p02/checkpoint-57",
+      "full_view_classification_loss": 1.1666185151206123,
+      "dropped_view_classification_loss": 1.2596679998216807,
+      "classification_loss": 1.1705103769567278,
+      "consistency_loss": 0.010445710015986423,
+      "tracked_total_loss": 1.1711371207402812,
+      "contextdrop_applied_ratio": 0.3,
+      "contextdrop_applied_count": 135,
+      "contextdrop_seen_count": 450,
+      "removed_section_counts": {
+        "AIMS": 1,
+        "BACKGROUND": 24,
+        "BACKGROUND AND AIMS": 1,
+        "BACKGROUND AND OBJECTIVE": 1,
+        "BACKGROUND AND OBJECTIVES": 2,
+        "BACKGROUND AND PURPOSE": 3,
+        "DESIGN": 4,
+        "INTERVENTION": 1,
+        "INTERVENTIONS": 1,
+        "MATERIAL AND METHODS": 4,
+        "MATERIALS AND METHODS": 6,
+        "METHOD": 3,
+        "METHODOLOGY": 1,
+        "METHODS": 47,
+        "OBJECTIVE": 17,
+        "OBJECTIVES": 5,
+        "PATIENTS AND METHODS": 5,
+        "PURPOSE": 2,
+        "RESEARCH DESIGN AND METHODS": 1,
+        "SETTING": 1,
+        "STUDY DESIGN": 2,
+        "STUDY DESIGN AND SETTING": 1,
+        "STUDY OBJECTIVE": 2
+      }
+    },
+    {
+      "version": "v6",
+      "epoch": 2,
+      "optimizer_step": 114,
+      "recorded_at_utc": "2026-09-29T08:39:40.646588+00:00",
+      "train_loss": 6.581450880619517,
+      "validation_loss": 0.784026026725769,
+      "accuracy": 0.64,
+      "macro_f1": 0.4438122332859175,
+      "weighted_f1": 0.6000568990042674,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.4749455337690632,
+      "selection_score": 0.43352489331436705,
+      "per_class_f1": {
+        "yes": 0.7368421052631579,
+        "no": 0.5945945945945946,
+        "maybe": 0.0
+      },
+      "per_class_precision": {
+        "yes": 0.7,
+        "no": 0.55,
+        "maybe": 0.0
+      },
+      "per_class_recall": {
+        "yes": 0.7777777777777778,
+        "no": 0.6470588235294118,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 30,
+        "no": 20,
+        "maybe": 0
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          21,
+          6,
+          0
+        ],
+        [
+          6,
+          11,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "gradient_norm": 84.30035400390625,
+      "learning_rate": 1.1219512195121953e-05,
+      "gpu_peak_allocated_gb": 4.097461700439453,
+      "gpu_peak_reserved_gb": 8.80859375,
+      "epoch_wall_seconds": 188.80882038804702,
+      "training_elapsed_seconds": 378.99935251194984,
+      "total_elapsed_seconds": 403.23353623994626,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v6/lora/contextdrop/checkpoints/v6_seed43_lr2e-5_ls0p02/checkpoint-114",
+      "full_view_classification_loss": 0.8297011258204778,
+      "dropped_view_classification_loss": 0.8157614161018972,
+      "classification_loss": 0.8331602761977249,
+      "consistency_loss": 0.008164612941097518,
+      "tracked_total_loss": 0.833650153544214,
+      "contextdrop_applied_ratio": 0.3,
+      "contextdrop_applied_count": 135,
+      "contextdrop_seen_count": 450,
+      "removed_section_counts": {
+        "AIMS": 1,
+        "BACKGROUND": 24,
+        "BACKGROUND AND AIMS": 1,
+        "BACKGROUND AND OBJECTIVE": 1,
+        "BACKGROUND AND OBJECTIVES": 2,
+        "BACKGROUND AND PURPOSE": 3,
+        "DESIGN": 4,
+        "INTERVENTION": 1,
+        "INTERVENTIONS": 1,
+        "MATERIAL AND METHODS": 4,
+        "MATERIALS AND METHODS": 6,
+        "METHOD": 3,
+        "METHODOLOGY": 1,
+        "METHODS": 47,
+        "OBJECTIVE": 17,
+        "OBJECTIVES": 5,
+        "PATIENTS AND METHODS": 5,
+        "PURPOSE": 2,
+        "RESEARCH DESIGN AND METHODS": 1,
+        "SETTING": 1,
+        "STUDY DESIGN": 2,
+        "STUDY DESIGN AND SETTING": 1,
+        "STUDY OBJECTIVE": 2
+      }
+    },
+    {
+      "version": "v6",
+      "epoch": 3,
+      "optimizer_step": 171,
+      "recorded_at_utc": "2026-09-29T08:42:47.596660+00:00",
+      "train_loss": 6.219169750548246,
+      "validation_loss": 0.8137985467910767,
+      "accuracy": 0.62,
+      "macro_f1": 0.44509421702404156,
+      "weighted_f1": 0.5947368421052631,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.46986201888162676,
+      "selection_score": 0.4260376868096166,
+      "per_class_f1": {
+        "yes": 0.7037037037037037,
+        "no": 0.631578947368421,
+        "maybe": 0.0
+      },
+      "per_class_precision": {
+        "yes": 0.7037037037037037,
+        "no": 0.5714285714285714,
+        "maybe": 0.0
+      },
+      "per_class_recall": {
+        "yes": 0.7037037037037037,
+        "no": 0.7058823529411765,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 27,
+        "no": 21,
+        "maybe": 2
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          19,
+          6,
+          2
+        ],
+        [
+          5,
+          12,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "gradient_norm": 2.4401676654815674,
+      "learning_rate": 5.658536585365853e-06,
+      "gpu_peak_allocated_gb": 4.0974345207214355,
+      "gpu_peak_reserved_gb": 8.80859375,
+      "epoch_wall_seconds": 186.9500658879988,
+      "training_elapsed_seconds": 565.9494183999486,
+      "total_elapsed_seconds": 590.183602127945,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v6/lora/contextdrop/checkpoints/v6_seed43_lr2e-5_ls0p02/checkpoint-171",
+      "full_view_classification_loss": 0.7814163968794876,
+      "dropped_view_classification_loss": 0.794960052271684,
+      "classification_loss": 0.7872585169474284,
+      "consistency_loss": 0.008384073907078163,
+      "tracked_total_loss": 0.7877615623176097,
+      "contextdrop_applied_ratio": 0.3,
+      "contextdrop_applied_count": 135,
+      "contextdrop_seen_count": 450,
+      "removed_section_counts": {
+        "AIMS": 1,
+        "BACKGROUND": 24,
+        "BACKGROUND AND AIMS": 1,
+        "BACKGROUND AND OBJECTIVE": 1,
+        "BACKGROUND AND OBJECTIVES": 2,
+        "BACKGROUND AND PURPOSE": 3,
+        "DESIGN": 4,
+        "INTERVENTION": 1,
+        "INTERVENTIONS": 1,
+        "MATERIAL AND METHODS": 4,
+        "MATERIALS AND METHODS": 6,
+        "METHOD": 3,
+        "METHODOLOGY": 1,
+        "METHODS": 47,
+        "OBJECTIVE": 17,
+        "OBJECTIVES": 5,
+        "PATIENTS AND METHODS": 5,
+        "PURPOSE": 2,
+        "RESEARCH DESIGN AND METHODS": 1,
+        "SETTING": 1,
+        "STUDY DESIGN": 2,
+        "STUDY DESIGN AND SETTING": 1,
+        "STUDY OBJECTIVE": 2
+      }
+    },
+    {
+      "version": "v6",
+      "epoch": 4,
+      "optimizer_step": 228,
+      "recorded_at_utc": "2026-09-29T08:45:59.388627+00:00",
+      "train_loss": 6.046955309416118,
+      "validation_loss": 0.8116741180419922,
+      "accuracy": 0.64,
+      "macro_f1": 0.4529505582137161,
+      "weighted_f1": 0.6074641148325359,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.4822076978939724,
+      "selection_score": 0.43718022328548645,
+      "per_class_f1": {
+        "yes": 0.7272727272727273,
+        "no": 0.631578947368421,
+        "maybe": 0.0
+      },
+      "per_class_precision": {
+        "yes": 0.7142857142857143,
+        "no": 0.5714285714285714,
+        "maybe": 0.0
+      },
+      "per_class_recall": {
+        "yes": 0.7407407407407407,
+        "no": 0.7058823529411765,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 28,
+        "no": 21,
+        "maybe": 1
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          20,
+          6,
+          1
+        ],
+        [
+          5,
+          12,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "gradient_norm": 61.04179382324219,
+      "learning_rate": 9.756097560975611e-08,
+      "gpu_peak_allocated_gb": 4.097448825836182,
+      "gpu_peak_reserved_gb": 8.80859375,
+      "epoch_wall_seconds": 191.79196723503992,
+      "training_elapsed_seconds": 757.7413856349885,
+      "total_elapsed_seconds": 781.975569362985,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v6/lora/contextdrop/checkpoints/v6_seed43_lr2e-5_ls0p02/checkpoint-228",
+      "full_view_classification_loss": 0.7594224701656236,
+      "dropped_view_classification_loss": 0.774343370894591,
+      "classification_loss": 0.7654024684925874,
+      "consistency_loss": 0.009089248171997716,
+      "tracked_total_loss": 0.7659478232264518,
+      "contextdrop_applied_ratio": 0.3,
+      "contextdrop_applied_count": 135,
+      "contextdrop_seen_count": 450,
+      "removed_section_counts": {
+        "AIMS": 1,
+        "BACKGROUND": 24,
+        "BACKGROUND AND AIMS": 1,
+        "BACKGROUND AND OBJECTIVE": 1,
+        "BACKGROUND AND OBJECTIVES": 2,
+        "BACKGROUND AND PURPOSE": 3,
+        "DESIGN": 4,
+        "INTERVENTION": 1,
+        "INTERVENTIONS": 1,
+        "MATERIAL AND METHODS": 4,
+        "MATERIALS AND METHODS": 6,
+        "METHOD": 3,
+        "METHODOLOGY": 1,
+        "METHODS": 47,
+        "OBJECTIVE": 17,
+        "OBJECTIVES": 5,
+        "PATIENTS AND METHODS": 5,
+        "PURPOSE": 2,
+        "RESEARCH DESIGN AND METHODS": 1,
+        "SETTING": 1,
+        "STUDY DESIGN": 2,
+        "STUDY DESIGN AND SETTING": 1,
+        "STUDY OBJECTIVE": 2
+      }
+    }
+  ],
+  "checkpoint_selection": {
+    "formula": "0.4*accuracy + 0.4*macro_f1 + 0.2*minimum_class_f1",
+    "maximum_accuracy": 0.66,
+    "accuracy_window": 0.02,
+    "accuracy_candidate_epochs": [
+      1,
+      2,
+      4
+    ],
+    "maximum_candidate_selection_score": 0.4495555555555556,
+    "score_tolerance": 0.005,
+    "near_score_candidate_epochs": [
+      1
+    ],
+    "tie_breakers": "lower validation loss, then earlier epoch",
+    "selected_epoch": 1,
+    "selected_checkpoint": "/home/gyeonglim/assignment1/output2/v6/lora/contextdrop/checkpoints/v6_seed43_lr2e-5_ls0p02/checkpoint-57",
+    "selected_metrics": {
+      "version": "v6",
+      "epoch": 1,
+      "optimizer_step": 57,
+      "recorded_at_utc": "2026-09-29T08:36:31.837767+00:00",
+      "train_loss": 9.245819627192983,
+      "validation_loss": 0.7986943125724792,
+      "accuracy": 0.66,
+      "macro_f1": 0.46388888888888885,
+      "weighted_f1": 0.6265000000000001,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.4800290486564996,
+      "selection_score": 0.4495555555555556,
+      "per_class_f1": {
+        "yes": 0.7666666666666667,
+        "no": 0.625,
+        "maybe": 0.0
+      },
+      "per_class_precision": {
+        "yes": 0.696969696969697,
+        "no": 0.6666666666666666,
+        "maybe": 0.0
+      },
+      "per_class_recall": {
+        "yes": 0.8518518518518519,
+        "no": 0.5882352941176471,
+        "maybe": 0.0
+      },
+      "actual_class_counts": {
+        "yes": 27,
+        "no": 17,
+        "maybe": 6
+      },
+      "predicted_class_counts": {
+        "yes": 33,
+        "no": 15,
+        "maybe": 2
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          23,
+          2,
+          2
+        ],
+        [
+          7,
+          10,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "gradient_norm": 21.617128372192383,
+      "learning_rate": 1.678048780487805e-05,
+      "gpu_peak_allocated_gb": 4.097437381744385,
+      "gpu_peak_reserved_gb": 8.806640625,
+      "epoch_wall_seconds": 190.1905321239028,
+      "training_elapsed_seconds": 190.1905321239028,
+      "total_elapsed_seconds": 214.42471585189924,
+      "expected_checkpoint": "/home/gyeonglim/assignment1/output2/v6/lora/contextdrop/checkpoints/v6_seed43_lr2e-5_ls0p02/checkpoint-57",
+      "full_view_classification_loss": 1.1666185151206123,
+      "dropped_view_classification_loss": 1.2596679998216807,
+      "classification_loss": 1.1705103769567278,
+      "consistency_loss": 0.010445710015986423,
+      "tracked_total_loss": 1.1711371207402812,
+      "contextdrop_applied_ratio": 0.3,
+      "contextdrop_applied_count": 135,
+      "contextdrop_seen_count": 450,
+      "removed_section_counts": {
+        "AIMS": 1,
+        "BACKGROUND": 24,
+        "BACKGROUND AND AIMS": 1,
+        "BACKGROUND AND OBJECTIVE": 1,
+        "BACKGROUND AND OBJECTIVES": 2,
+        "BACKGROUND AND PURPOSE": 3,
+        "DESIGN": 4,
+        "INTERVENTION": 1,
+        "INTERVENTIONS": 1,
+        "MATERIAL AND METHODS": 4,
+        "MATERIALS AND METHODS": 6,
+        "METHOD": 3,
+        "METHODOLOGY": 1,
+        "METHODS": 47,
+        "OBJECTIVE": 17,
+        "OBJECTIVES": 5,
+        "PATIENTS AND METHODS": 5,
+        "PURPOSE": 2,
+        "RESEARCH DESIGN AND METHODS": 1,
+        "SETTING": 1,
+        "STUDY DESIGN": 2,
+        "STUDY DESIGN AND SETTING": 1,
+        "STUDY OBJECTIVE": 2
+      }
+    }
+  },
+  "parameter_counts": {
+    "total": 1548072448,
+    "trainable": 4358144
+  },
+  "maximum_gpu_allocated_gb": 4.097461700439453,
+  "maximum_gpu_reserved_gb": 8.80859375,
+  "timing": {
+    "started_at_utc": "2026-09-29T08:32:57.413006+00:00",
+    "finished_at_utc": "2026-09-29T08:46:05.726355+00:00",
+    "total_wall_seconds": 788.3196691120975,
+    "trainer_train_runtime_seconds": 759.0033
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "version": "v4",
+  "method": "full",
+  "seed": 43,
+  "learning_rate": 2e-05,
+  "label_smoothing": 0.02,
+  "checkpoint": "/home/gyeonglim/assignment1/output2/v4/full_finetuning/checkpoints/v4_seed43_lr2e-5_ls0p02/checkpoint-114",
+  "inference_wall_seconds": 60.75271154893562,
+  "metrics": {
+    "accuracy": 0.726,
+    "macro_f1": 0.5820771887870334,
+    "weighted_f1": 0.7164395682210708,
+    "minimum_class_f1": 0.20833333333333334,
+    "balanced_accuracy": 0.5771641030838356,
+    "per_class": {
+      "yes": {
+        "precision": 0.7755775577557755,
+        "recall": 0.8514492753623188,
+        "f1": 0.8117443868739206,
+        "support": 276,
+        "predicted_count": 303
+      },
+      "no": {
+        "precision": 0.7564102564102564,
+        "recall": 0.6982248520710059,
+        "f1": 0.7261538461538461,
+        "support": 169,
+        "predicted_count": 156
+      },
+      "maybe": {
+        "precision": 0.24390243902439024,
+        "recall": 0.18181818181818182,
+        "f1": 0.20833333333333334,
+        "support": 55,
+        "predicted_count": 41
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        235,
+        24,
+        17
+      ],
+      [
+        37,
+        118,
+        14
+      ],
+      [
+        31,
+        14,
+        10
+      ]
+    ],
+    "num_samples": 500,
+    "selection_score": 0.56489754218148
+  },
+  "provenance": "reused existing v4 test result; selected checkpoint unchanged"
+}

@@ -1,0 +1,51 @@
+{
+  "version": "v6",
+  "method": "lora",
+  "experiment": "contextdrop",
+  "statistics": {
+    "accuracy": {
+      "mean": 0.714,
+      "sample_std": 0.013114877048604014
+    },
+    "macro_f1": {
+      "mean": 0.5150981048885227,
+      "sample_std": 0.020774585383760272
+    },
+    "weighted_f1": {
+      "mean": 0.6794175121795555,
+      "sample_std": 0.0034854130013488574
+    },
+    "minimum_class_f1": {
+      "mean": 0.05128205128205129,
+      "sample_std": 0.0888231183368655
+    },
+    "balanced_accuracy": {
+      "mean": 0.5318593706553573,
+      "sample_std": 0.004191871185907129
+    },
+    "selection_score": {
+      "mean": 0.5018956522118193,
+      "sample_std": 0.021376428342377417
+    },
+    "yes_f1": {
+      "mean": 0.7887866425929962,
+      "sample_std": 0.007110873162730033
+    },
+    "no_f1": {
+      "mean": 0.7052256207905204,
+      "sample_std": 0.021348626437053708
+    },
+    "maybe_f1": {
+      "mean": 0.05128205128205129,
+      "sample_std": 0.0888231183368655
+    },
+    "maybe_precision": {
+      "mean": 0.08695652173913043,
+      "sample_std": 0.1506131137016415
+    },
+    "maybe_recall": {
+      "mean": 0.03636363636363636,
+      "sample_std": 0.06298366572977736
+    }
+  }
+}

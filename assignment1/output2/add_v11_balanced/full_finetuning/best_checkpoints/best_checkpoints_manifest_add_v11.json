@@ -1,0 +1,20 @@
+{
+  "version": "add_v11_balanced",
+  "method": "full",
+  "learning_rate": 2e-05,
+  "label_smoothing": 0.02,
+  "checkpoints": {
+    "42": {
+      "link": "/home/gyeonglim/assignment1/output2/add_v11_balanced/full_finetuning/best_checkpoints/seed42_best_checkpoint_add_v11",
+      "target": "/home/gyeonglim/assignment1/output2/add_v11_balanced/full_finetuning/checkpoints/add_v11_balanced_seed42_lr2e-5_ls0p02/checkpoint-150"
+    },
+    "43": {
+      "link": "/home/gyeonglim/assignment1/output2/add_v11_balanced/full_finetuning/best_checkpoints/seed43_best_checkpoint_add_v11",
+      "target": "/home/gyeonglim/assignment1/output2/add_v11_balanced/full_finetuning/checkpoints/add_v11_balanced_seed43_lr2e-5_ls0p02/checkpoint-225"
+    },
+    "44": {
+      "link": "/home/gyeonglim/assignment1/output2/add_v11_balanced/full_finetuning/best_checkpoints/seed44_best_checkpoint_add_v11",
+      "target": "/home/gyeonglim/assignment1/output2/add_v11_balanced/full_finetuning/checkpoints/add_v11_balanced_seed44_lr2e-5_ls0p02/checkpoint-75"
+    }
+  }
+}

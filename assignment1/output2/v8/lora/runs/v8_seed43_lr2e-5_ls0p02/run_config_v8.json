@@ -1,0 +1,56 @@
+{
+  "version": "v8",
+  "method": "lora",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lora_target_modules": [
+    "q_proj",
+    "v_proj",
+    "down_proj"
+  ],
+  "frozen_source_lora_target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "trainable_lora_target_modules": [
+    "down_proj"
+  ],
+  "source_v7_checkpoint": "/home/gyeonglim/assignment1/output2/v7/lora/best_checkpoints/seed43_best_checkpoint_v7",
+  "source_v7_checkpoint_resolved": "/home/gyeonglim/assignment1/output2/v7/lora/checkpoints/v7_seed43_lr1e-5_ls0p02/checkpoint-57",
+  "initialization": "v7 q/v adapter weights plus newly initialized down_proj adapter",
+  "seed": 43,
+  "learning_rate": 2e-05,
+  "label_smoothing": 0.02,
+  "label_smoothing_space": "yes/no/maybe tokens only",
+  "label_smoothing_distribution": "0.98 target, 0.01 each other class token",
+  "loss_space": "full vocabulary at the single class-token position",
+  "class_weight_reduction": "mean(weight * sample_loss); no batch weight-sum division",
+  "supervised_tokens": "one class token; prompt/EOS/padding excluded",
+  "epochs": 4,
+  "early_stopping_patience": 2,
+  "early_stopping_threshold": 0.005,
+  "early_stopping_metric": "validation selection_score",
+  "train_batch_size_per_device": 1,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "eval_batch_size_per_device": 1,
+  "optimizer": "AdamW (adamw_torch)",
+  "lr_scheduler": "linear",
+  "warmup_steps": 23,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "max_sequence_length": 2048,
+  "class_weights": {
+    "yes": 1.0,
+    "no": 1.0,
+    "maybe": 1.5
+  },
+  "precision": "bf16 required",
+  "evaluation_strategy": "epoch",
+  "checkpoint_strategy": "epoch",
+  "train_validation_source": "pubmedqa_official/data/pqal_fold3",
+  "reused_split_manifest": "output2/v1/data_split_manifest_v1.json",
+  "final_test_source": "pubmedqa_official/data/test_set.json"
+}

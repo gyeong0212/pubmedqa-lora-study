@@ -1,0 +1,28 @@
+{
+  "version": "v1",
+  "method": "full",
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "seed": 43,
+  "learning_rate": 1e-05,
+  "epochs": 5,
+  "train_batch_size_per_device": 1,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "eval_batch_size_per_device": 1,
+  "optimizer": "AdamW (adamw_torch)",
+  "lr_scheduler": "linear",
+  "warmup_steps": 30,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "max_sequence_length": 2048,
+  "class_weights": {
+    "yes": 1.0,
+    "no": 1.0,
+    "maybe": 1.5
+  },
+  "evaluation_strategy": "epoch",
+  "checkpoint_strategy": "epoch",
+  "data_source": "pubmedqa_official/data/pqal_fold3",
+  "final_test_source": "pubmedqa_official/data/test_set.json",
+  "split": "fixed stratified 450/50 hold-out from pqal_fold3"
+}

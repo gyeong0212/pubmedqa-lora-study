@@ -1,0 +1,21 @@
+{
+  "version": "v6",
+  "method": "full",
+  "experiment": "contextdrop",
+  "learning_rate": 2e-05,
+  "label_smoothing": 0.02,
+  "checkpoints": {
+    "42": {
+      "link": "/home/gyeonglim/assignment1/output2/v6/full_finetuning/contextdrop/best_checkpoints/seed42_best_checkpoint_v6",
+      "target": "/home/gyeonglim/assignment1/output2/v6/full_finetuning/contextdrop/checkpoints/v6_seed42_lr2e-5_ls0p02/checkpoint-171"
+    },
+    "43": {
+      "link": "/home/gyeonglim/assignment1/output2/v6/full_finetuning/contextdrop/best_checkpoints/seed43_best_checkpoint_v6",
+      "target": "/home/gyeonglim/assignment1/output2/v6/full_finetuning/contextdrop/checkpoints/v6_seed43_lr2e-5_ls0p02/checkpoint-228"
+    },
+    "44": {
+      "link": "/home/gyeonglim/assignment1/output2/v6/full_finetuning/contextdrop/best_checkpoints/seed44_best_checkpoint_v6",
+      "target": "/home/gyeonglim/assignment1/output2/v6/full_finetuning/contextdrop/checkpoints/v6_seed44_lr2e-5_ls0p02/checkpoint-114"
+    }
+  }
+}

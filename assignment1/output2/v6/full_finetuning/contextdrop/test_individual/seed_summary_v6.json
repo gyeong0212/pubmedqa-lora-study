@@ -1,0 +1,51 @@
+{
+  "version": "v6",
+  "method": "full",
+  "experiment": "contextdrop",
+  "statistics": {
+    "accuracy": {
+      "mean": 0.7413333333333334,
+      "sample_std": 0.0030550504633038962
+    },
+    "macro_f1": {
+      "mean": 0.5570672814116219,
+      "sample_std": 0.017040418500084024
+    },
+    "weighted_f1": {
+      "mean": 0.714921874608652,
+      "sample_std": 0.00867599238767453
+    },
+    "minimum_class_f1": {
+      "mean": 0.10600665148161219,
+      "sample_std": 0.03876602955618874
+    },
+    "balanced_accuracy": {
+      "mean": 0.5654624453955558,
+      "sample_std": 0.010105521180900943
+    },
+    "selection_score": {
+      "mean": 0.5405615761943046,
+      "sample_std": 0.014163945027216705
+    },
+    "yes_f1": {
+      "mean": 0.8141362981078273,
+      "sample_std": 0.0009614774412815257
+    },
+    "no_f1": {
+      "mean": 0.7510588946454262,
+      "sample_std": 0.013814358279802331
+    },
+    "maybe_f1": {
+      "mean": 0.10600665148161219,
+      "sample_std": 0.03876602955618874
+    },
+    "maybe_precision": {
+      "mean": 0.2541507024265645,
+      "sample_std": 0.06900098421067738
+    },
+    "maybe_recall": {
+      "mean": 0.07272727272727272,
+      "sample_std": 0.03636363636363636
+    }
+  }
+}

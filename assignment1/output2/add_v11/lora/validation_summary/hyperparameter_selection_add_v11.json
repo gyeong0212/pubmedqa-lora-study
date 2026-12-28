@@ -1,0 +1,204 @@
+{
+  "version": "add_v11",
+  "method": "lora",
+  "selection_data": "validation only; final test was not loaded",
+  "selection_rules": {
+    "accuracy_prefilter": false,
+    "order": [
+      "maximum validation soft-voting selection score",
+      "maximum seed mean selection score on an exact ensemble tie",
+      "lower validation loss",
+      "lower learning rate"
+    ]
+  },
+  "all_settings": [
+    {
+      "name": "lr1e-5_ls0p02",
+      "learning_rate": 1e-05,
+      "label_smoothing": 0.02,
+      "seed_statistics": {
+        "accuracy_mean": 0.6866666666666666,
+        "accuracy_sample_std": 0.011547005383792462,
+        "macro_f1_mean": 0.49652242495560217,
+        "macro_f1_sample_std": 0.008590863129968705,
+        "weighted_f1_mean": 0.6577225927599496,
+        "weighted_f1_sample_std": 0.01096867154246595,
+        "minimum_class_f1_mean": 0.0,
+        "minimum_class_f1_sample_std": 0.0,
+        "balanced_accuracy_mean": 0.5303800532558702,
+        "balanced_accuracy_sample_std": 0.00991314220742832,
+        "validation_loss_mean": 0.7749264637629191,
+        "validation_loss_sample_std": 0.008707126355783811,
+        "selection_score_mean": 0.47327563664890754,
+        "selection_score_sample_std": 0.008048780198209133,
+        "yes_f1_mean": 0.756348596526177,
+        "yes_f1_sample_std": 0.012148818505966887,
+        "no_f1_mean": 0.7332186783406295,
+        "no_f1_sample_std": 0.016079002765821325,
+        "maybe_f1_mean": 0.0,
+        "maybe_f1_sample_std": 0.0
+      },
+      "validation_ensemble_metrics": {
+        "accuracy": 0.7,
+        "macro_f1": 0.5064102564102564,
+        "weighted_f1": 0.6703846153846155,
+        "minimum_class_f1": 0.0,
+        "balanced_accuracy": 0.541031227305737,
+        "per_class": {
+          "yes": {
+            "precision": 0.8,
+            "recall": 0.7407407407407407,
+            "f1": 0.7692307692307693,
+            "support": 27,
+            "predicted_count": 25
+          },
+          "no": {
+            "precision": 0.6521739130434783,
+            "recall": 0.8823529411764706,
+            "f1": 0.75,
+            "support": 17,
+            "predicted_count": 23
+          },
+          "maybe": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 6,
+            "predicted_count": 2
+          }
+        },
+        "confusion_matrix_labels": [
+          "yes",
+          "no",
+          "maybe"
+        ],
+        "confusion_matrix": [
+          [
+            20,
+            5,
+            2
+          ],
+          [
+            2,
+            15,
+            0
+          ],
+          [
+            3,
+            3,
+            0
+          ]
+        ],
+        "num_samples": 50,
+        "selection_score": 0.48256410256410254
+      },
+      "seed_best_checkpoints": {
+        "42": "/home/gyeonglim/assignment1/output2/add_v11/lora/checkpoints/add_v11_seed42_lr1e-5_ls0p02/checkpoint-126",
+        "43": "/home/gyeonglim/assignment1/output2/add_v11/lora/checkpoints/add_v11_seed43_lr1e-5_ls0p02/checkpoint-189",
+        "44": "/home/gyeonglim/assignment1/output2/add_v11/lora/checkpoints/add_v11_seed44_lr1e-5_ls0p02/checkpoint-189"
+      },
+      "seed_selected_epochs": {
+        "42": 2,
+        "43": 3,
+        "44": 3
+      }
+    }
+  ],
+  "ensemble_score_candidate_settings": [
+    "lr1e-5_ls0p02"
+  ],
+  "seed_score_candidate_settings": [
+    "lr1e-5_ls0p02"
+  ],
+  "selected_setting": {
+    "name": "lr1e-5_ls0p02",
+    "learning_rate": 1e-05,
+    "label_smoothing": 0.02,
+    "seed_statistics": {
+      "accuracy_mean": 0.6866666666666666,
+      "accuracy_sample_std": 0.011547005383792462,
+      "macro_f1_mean": 0.49652242495560217,
+      "macro_f1_sample_std": 0.008590863129968705,
+      "weighted_f1_mean": 0.6577225927599496,
+      "weighted_f1_sample_std": 0.01096867154246595,
+      "minimum_class_f1_mean": 0.0,
+      "minimum_class_f1_sample_std": 0.0,
+      "balanced_accuracy_mean": 0.5303800532558702,
+      "balanced_accuracy_sample_std": 0.00991314220742832,
+      "validation_loss_mean": 0.7749264637629191,
+      "validation_loss_sample_std": 0.008707126355783811,
+      "selection_score_mean": 0.47327563664890754,
+      "selection_score_sample_std": 0.008048780198209133,
+      "yes_f1_mean": 0.756348596526177,
+      "yes_f1_sample_std": 0.012148818505966887,
+      "no_f1_mean": 0.7332186783406295,
+      "no_f1_sample_std": 0.016079002765821325,
+      "maybe_f1_mean": 0.0,
+      "maybe_f1_sample_std": 0.0
+    },
+    "validation_ensemble_metrics": {
+      "accuracy": 0.7,
+      "macro_f1": 0.5064102564102564,
+      "weighted_f1": 0.6703846153846155,
+      "minimum_class_f1": 0.0,
+      "balanced_accuracy": 0.541031227305737,
+      "per_class": {
+        "yes": {
+          "precision": 0.8,
+          "recall": 0.7407407407407407,
+          "f1": 0.7692307692307693,
+          "support": 27,
+          "predicted_count": 25
+        },
+        "no": {
+          "precision": 0.6521739130434783,
+          "recall": 0.8823529411764706,
+          "f1": 0.75,
+          "support": 17,
+          "predicted_count": 23
+        },
+        "maybe": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6,
+          "predicted_count": 2
+        }
+      },
+      "confusion_matrix_labels": [
+        "yes",
+        "no",
+        "maybe"
+      ],
+      "confusion_matrix": [
+        [
+          20,
+          5,
+          2
+        ],
+        [
+          2,
+          15,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ],
+      "num_samples": 50,
+      "selection_score": 0.48256410256410254
+    },
+    "seed_best_checkpoints": {
+      "42": "/home/gyeonglim/assignment1/output2/add_v11/lora/checkpoints/add_v11_seed42_lr1e-5_ls0p02/checkpoint-126",
+      "43": "/home/gyeonglim/assignment1/output2/add_v11/lora/checkpoints/add_v11_seed43_lr1e-5_ls0p02/checkpoint-189",
+      "44": "/home/gyeonglim/assignment1/output2/add_v11/lora/checkpoints/add_v11_seed44_lr1e-5_ls0p02/checkpoint-189"
+    },
+    "seed_selected_epochs": {
+      "42": 2,
+      "43": 3,
+      "44": 3
+    }
+  }
+}

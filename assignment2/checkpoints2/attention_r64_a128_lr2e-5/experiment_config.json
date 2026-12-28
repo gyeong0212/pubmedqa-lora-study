@@ -1,0 +1,44 @@
+{
+  "experiment_name": "qwen25-1.5b_attention_r64_a128_lr2e-5",
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "fold": 0,
+  "seed": 42,
+  "max_length": 1024,
+  "training": {
+    "num_train_epochs": 20,
+    "train_batch_size": 4,
+    "eval_batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 2e-05,
+    "optimizer": "adamw_torch",
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_epsilon": 1e-08,
+    "weight_decay": 0.01,
+    "lr_scheduler": "linear",
+    "warmup_ratio": 0.05,
+    "max_grad_norm": 1.0,
+    "label_smoothing": 0.0,
+    "bf16": true,
+    "gradient_checkpointing": false
+  },
+  "lora": {
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "layers_to_transform": null,
+    "layers_pattern": null,
+    "r": 64,
+    "alpha": 128,
+    "dropout": 0.05
+  },
+  "early_stopping": {
+    "patience": 4,
+    "threshold": 0.0,
+    "selection_metric": "eval_accuracy",
+    "greater_is_better": true
+  }
+}

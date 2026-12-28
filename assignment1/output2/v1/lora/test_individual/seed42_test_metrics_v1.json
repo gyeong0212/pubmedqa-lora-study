@@ -1,0 +1,57 @@
+{
+  "version": "v1",
+  "method": "lora",
+  "seed": 42,
+  "selected_learning_rate": 1e-05,
+  "checkpoint": "/home/gyeonglim/assignment1/output2/v1/lora/runs/v1_seed42_lr1e-5/checkpoints_v1/checkpoint-57",
+  "test_data": "pubmedqa_official/data/test_set.json",
+  "precision": "bf16",
+  "evaluation_wall_seconds": 78.94325348711573,
+  "metrics": {
+    "accuracy": 0.718,
+    "macro_f1": 0.503746868307028,
+    "minimum_class_f1": 0.0,
+    "per_class": {
+      "yes": {
+        "precision": 0.7557755775577558,
+        "recall": 0.8297101449275363,
+        "f1": 0.7910189982728842,
+        "support": 276
+      },
+      "no": {
+        "precision": 0.6770833333333334,
+        "recall": 0.7692307692307693,
+        "f1": 0.7202216066481995,
+        "support": 169
+      },
+      "maybe": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 55
+      }
+    },
+    "confusion_matrix_labels": [
+      "yes",
+      "no",
+      "maybe"
+    ],
+    "confusion_matrix": [
+      [
+        229,
+        45,
+        2
+      ],
+      [
+        36,
+        130,
+        3
+      ],
+      [
+        38,
+        17,
+        0
+      ]
+    ]
+  }
+}

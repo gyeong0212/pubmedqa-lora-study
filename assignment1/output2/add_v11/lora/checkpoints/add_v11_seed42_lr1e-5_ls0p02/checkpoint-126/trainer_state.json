@@ -1,0 +1,121 @@
+{
+  "best_global_step": 63,
+  "best_metric": 0.4689073808385143,
+  "best_model_checkpoint": "/home/gyeonglim/assignment1/output2/add_v11/lora/checkpoints/add_v11_seed42_lr1e-5_ls0p02/checkpoint-63",
+  "epoch": 2.0,
+  "eval_steps": 500,
+  "global_step": 126,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 1.0,
+      "grad_norm": 42.86983108520508,
+      "learning_rate": 8.296943231441049e-06,
+      "loss": 10.070729089161706,
+      "step": 63
+    },
+    {
+      "epoch": 1.0,
+      "eval_accuracy": 0.68,
+      "eval_actual_maybe": 6,
+      "eval_actual_no": 17,
+      "eval_actual_yes": 27,
+      "eval_balanced_accuracy": 0.5286855482933914,
+      "eval_cm_maybe_maybe": 0,
+      "eval_cm_maybe_no": 3,
+      "eval_cm_maybe_yes": 3,
+      "eval_cm_no_maybe": 0,
+      "eval_cm_no_no": 15,
+      "eval_cm_no_yes": 2,
+      "eval_cm_yes_maybe": 2,
+      "eval_cm_yes_no": 6,
+      "eval_cm_yes_yes": 19,
+      "eval_loss": 0.8015695810317993,
+      "eval_macro_f1": 0.49226845209628567,
+      "eval_maybe_f1": 0.0,
+      "eval_minimum_class_f1": 0.0,
+      "eval_no_f1": 0.7317073170731707,
+      "eval_predicted_maybe": 2,
+      "eval_predicted_no": 24,
+      "eval_predicted_yes": 24,
+      "eval_runtime": 6.1141,
+      "eval_samples_per_second": 8.178,
+      "eval_selection_score": 0.4689073808385143,
+      "eval_steps_per_second": 8.178,
+      "eval_weighted_f1": 0.6511334289813486,
+      "eval_yes_f1": 0.7450980392156863,
+      "step": 63
+    },
+    {
+      "epoch": 2.0,
+      "grad_norm": 27.992958068847656,
+      "learning_rate": 5.545851528384279e-06,
+      "loss": 7.030266655815972,
+      "step": 126
+    },
+    {
+      "epoch": 2.0,
+      "eval_accuracy": 0.68,
+      "eval_actual_maybe": 6,
+      "eval_actual_no": 17,
+      "eval_actual_yes": 27,
+      "eval_balanced_accuracy": 0.5286855482933914,
+      "eval_cm_maybe_maybe": 0,
+      "eval_cm_maybe_no": 3,
+      "eval_cm_maybe_yes": 3,
+      "eval_cm_no_maybe": 0,
+      "eval_cm_no_no": 15,
+      "eval_cm_no_yes": 2,
+      "eval_cm_yes_maybe": 2,
+      "eval_cm_yes_no": 6,
+      "eval_cm_yes_yes": 19,
+      "eval_loss": 0.7848148941993713,
+      "eval_macro_f1": 0.49226845209628567,
+      "eval_maybe_f1": 0.0,
+      "eval_minimum_class_f1": 0.0,
+      "eval_no_f1": 0.7317073170731707,
+      "eval_predicted_maybe": 2,
+      "eval_predicted_no": 24,
+      "eval_predicted_yes": 24,
+      "eval_runtime": 6.0835,
+      "eval_samples_per_second": 8.219,
+      "eval_selection_score": 0.4689073808385143,
+      "eval_steps_per_second": 8.219,
+      "eval_weighted_f1": 0.6511334289813486,
+      "eval_yes_f1": 0.7450980392156863,
+      "step": 126
+    }
+  ],
+  "logging_steps": 500,
+  "max_steps": 252,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 4,
+  "save_steps": 500,
+  "stateful_callbacks": {
+    "EarlyStoppingCallback": {
+      "args": {
+        "early_stopping_patience": 2,
+        "early_stopping_threshold": 0.0
+      },
+      "attributes": {
+        "early_stopping_patience_counter": 1
+      }
+    },
+    "TrainerControl": {
+      "args": {
+        "should_epoch_stop": false,
+        "should_evaluate": false,
+        "should_log": false,
+        "should_save": true,
+        "should_training_stop": false
+      },
+      "attributes": {}
+    }
+  },
+  "total_flos": 3222345549791232.0,
+  "train_batch_size": 1,
+  "trial_name": null,
+  "trial_params": null
+}
